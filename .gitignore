@@ -1,0 +1,16 @@
+.env*
+.streamlit/
+.venv*/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+*.log
+*.sqlite*
+*.db
+*.parquet
+*.csv
+*.pem
+*.key
+*.zip
+.DS_Store
